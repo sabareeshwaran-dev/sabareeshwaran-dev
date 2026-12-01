@@ -90,18 +90,29 @@ A personal health and wellness application designed to help users maintain healt
 
 <p>
   <a href="https://github.com/sabareeshwaran-dev/HealthCheck">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
+    <img src="https://img.shields.io/badge/Source_Code-View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
   </a>
-  <img src="https://img.shields.io/badge/Live_Demo-Coming_Soon-orange?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo Coming Soon"/>
 </p>
 
-### 🌐 3. Personal Portfolio
+### 💼 3. LinkedIn Project
 
-A professional portfolio showcasing my education, technical skills, projects and development journey.
+A LinkedIn-related project developed as part of my development journey.
 
 <p>
-  <a href="https://sabareeshwaran-dev.lovable.app">
-    <img src="https://img.shields.io/badge/Live_Portfolio-Explore_Now-315fbd?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <a href="https://github.com/sabareeshwaran-dev/linkedln_project">
+    <img src="https://img.shields.io/badge/Source_Code-View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+  </a>
+</p>
+
+---
+
+## 🌐 Personal Website
+
+Visit my personal portfolio to explore my education, technical skills, projects and development journey.
+
+<p align="left">
+  <a href="https://sabareeshwaran-dev.lovable.app/">
+    <img src="https://img.shields.io/badge/Live_Portfolio-Explore_Now-315fbd?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Portfolio"/>
   </a>
 </p>
 
@@ -120,25 +131,17 @@ A professional portfolio showcasing my education, technical skills, projects and
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabareeshwaran-dev&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sabareeshwaran-s-b92957338/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://sabareeshwaran-dev.lovable.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-315fbd?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <a href="https://sabareeshwaran-dev.lovable.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-315fbd?style=for-the-badge&logo=googlechrome" alt="Portfolio"/>
   </a>
   <a href="https://github.com/sabareeshwaran-dev">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
